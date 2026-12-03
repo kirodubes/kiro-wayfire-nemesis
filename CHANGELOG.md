@@ -3,6 +3,20 @@
 All notable changes to **kiro-wayfire** are documented here.
 Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 
+## 2026.12.03
+
+### What Changed
+- New testing twin `kiro-wayfire-nemesis` (opt-in, not on any ISO), cloned with full history from
+  production `d895a3f`. First change: a user without the edition's config (made before it was installed, or a
+  deleted folder) gets it at login; before, wayfire then runs on its built-in defaults, without Kiro's config.
+
+### Technical Details
+- `usr/bin/kiro-wayfire-session` calls `kiro-seed-config .config/wayfire.ini .config/wayfire .config/fuzzel .config/waybar/config-wayfire.jsonc` (kiro-system-files, guarded) before `exec wayfire`.
+
+### Files Modified
+- `usr/bin/kiro-wayfire-session`
+- `CLAUDE.md`, `README.md`, `CHANGELOG.md`
+
 ## 2026.11.29
 
 ### What Changed

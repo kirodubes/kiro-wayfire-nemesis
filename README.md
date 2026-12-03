@@ -1,5 +1,7 @@
 # kiro-wayfire
 
+> **Testing twin** of [kiro-wayfire](https://github.com/kirodubes/kiro-wayfire): installs instead of it (`provides`/`conflicts`) to test changes before they reach the released edition. Not for daily use.
+
 The **wayfire desktop edition** of Kiro — the 3D-effects member of the Kiro Wayland line (sibling to [kiro-hyprland](https://github.com/kirodubes/kiro-hyprland)).
 
 ## What it is

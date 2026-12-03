@@ -1,5 +1,16 @@
 # kiro-wayfire — Claude project instructions
 
+**This is kiro-wayfire-nemesis, the testing twin of `~/KIRO/kiro-wayfire`** (cloned with full history from production `d895a3f`,
+2026-12-03). Package `kiro-wayfire-nemesis` (recipe `~/KIRO-PKG-BUILD-APPS/kiro-wayfire-nemesis`, flow `flow-kiro-wayfire-nemesis`,
+nemesis_repo) provides/conflicts `kiro-wayfire`: an opt-in swap, never on an ISO list. Every change to this edition is
+tested here first (Erik, 2026-12-03: a `-nemesis` twin for every tiling WM). **Hold:** nothing goes to production
+until Erik promotes all KiroTux ISOs at once, after considerable testing.
+
+**Sync production → twin before every flow:** `git fetch production && git merge production/main` (remote
+`production` = `~/KIRO/kiro-wayfire`). **Differs from production:** `usr/bin/kiro-wayfire-session` calls `kiro-seed-config .config/wayfire.ini .config/wayfire .config/fuzzel .config/waybar/config-wayfire.jsonc` (kiro-system-files, guarded) before `exec wayfire`. Study: Kiro-HQ
+`STUDIES/TWM-CONFIG-FOLDER-STUDY.md`; test plan `Kirotux/TWM-TWINS-TESTPLAN.md`. **Break test** every round:
+`~/.bin/kirotux-break-test.sh --host <box-ip> kiro-wayfire-nemesis`.
+
 ## Overview
 Config package for the **Kiro wayfire edition** — the 3D-effects member of the KIROTUX Wayland
 line (sibling to [kiro-hyprland](../kiro-hyprland/CLAUDE.md)). Public, open-core, shipped via
