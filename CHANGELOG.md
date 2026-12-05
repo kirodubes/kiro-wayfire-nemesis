@@ -15,7 +15,7 @@ Format: one dated entry per day (`YYYY.MM.DD`), newest first.
   hypridle lock path is replaced. Existing users keep their seeded config until skell.
 
 ### Files Modified
-- , 
+- `etc/skel/.config/wayfire.ini`, `etc/skel/.config/wayfire/keybindings.txt`
 
 ## 2026.12.03
 
