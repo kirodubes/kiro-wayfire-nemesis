@@ -3,6 +3,20 @@
 All notable changes to **kiro-wayfire** are documented here.
 Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 
+## 2026.12.05
+
+### What Changed
+- **Super+Ctrl+L opens the lock-screen wallpaper picker (archlinux-betterlockscreen), as on every X11 edition; it
+  no longer locks** (Erik: the same key on all systems, never a lock). Locking: archlinux-logout (Lock) or idle
+  (hypridle). keybindings.txt says "Lock-screen wallpaper (archlinux-betterlockscreen)".
+
+### Technical Details
+- The super+ctrl+L line runs archlinux-betterlockscreen instead of loginctl lock-session; the comment about the
+  hypridle lock path is replaced. Existing users keep their seeded config until skell.
+
+### Files Modified
+- , 
+
 ## 2026.12.03
 
 ### What Changed
