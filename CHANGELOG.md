@@ -9,13 +9,18 @@ Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 - **Super+Ctrl+L opens the lock-screen wallpaper picker (archlinux-betterlockscreen), as on every X11 edition; it
   no longer locks** (Erik: the same key on all systems, never a lock). Locking: archlinux-logout (Lock) or idle
   (hypridle). keybindings.txt says "Lock-screen wallpaper (archlinux-betterlockscreen)".
+- **Print and Super+Print make a screenshot again.** The binding said `KEY_PRINT`, but the Print key sends evdev
+  `KEY_SYSRQ`, so neither key did anything (desktop test: super+print FAIL).
 
 ### Technical Details
 - The super+ctrl+L line runs archlinux-betterlockscreen instead of loginctl lock-session; the comment about the
   hypridle lock path is replaced. Existing users keep their seeded config until skell.
+- wayfire.ini: `binding_screenshot_region = KEY_SYSRQ`, `binding_screenshot_screen = <super> KEY_SYSRQ`. Tested on
+  picard as newuser: Super+Print wrote a file to ~/Pictures/Screenshots (0 → 1); with KEY_PRINT nothing.
 
 ### Files Modified
 - `etc/skel/.config/wayfire.ini`, `etc/skel/.config/wayfire/keybindings.txt`
+- `etc/skel/.config/wayfire.ini`
 
 ## 2026.12.03
 
